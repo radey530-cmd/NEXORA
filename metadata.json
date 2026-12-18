@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA",
+  "description": "NEXORA Next-Generation Messenger with end-to-end encryption, Supabase real-time messaging, WebRTC calls, Nearby offline transfer, Net Guard DoH, and optional Shizuku diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

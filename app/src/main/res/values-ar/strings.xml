@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXORA</string>
+    <string name="tagline">تواصل بلا حدود · خصوصية بلا تنازلات</string>
+    <string name="welcome_subtitle">تواصل بلا حدود في أي مكان وأي وقت — عبر الإنترنت أو محليًا</string>
+    <string name="create_account">إنشاء حساب جديد</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="guest_local_mode">وضع محلي / قريب (بدون سحابة)</string>
+    <string name="quick_tile_label">مزامنة NEXORA</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">الدردشات</string>
+    <string name="nav_calls">المكالمات</string>
+    <string name="nav_groups">المجموعات</string>
+    <string name="nav_more">المزيد</string>
+
+    <!-- Filter Tabs -->
+    <string name="tab_all">الكل</string>
+    <string name="tab_groups">المجموعات</string>
+    <string name="tab_channels">القنوات</string>
+
+    <!-- Sound Mute Chip -->
+    <string name="sound_on">الصوت مفعّل</string>
+    <string name="sound_muted">مكتوم</string>
+
+    <!-- Auth -->
+    <string name="email_label">البريد الإلكتروني</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="username_label">اسم المستخدم (فريد)</string>
+    <string name="full_name_label">الاسم الكامل</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="reset_password_sent">تم إرسال رابط استعادة كلمة المرور إلى بريدك.</string>
+    <string name="supabase_not_configured">خادم Supabase غير مهيأ بعد. أضف SUPABASE_URL و SUPABASE_ANON_KEY في لوحة Secrets لتفعيل الحسابات والمراسلة السحابية.</string>
+
+    <!-- Friends & Invite Code -->
+    <string name="add_friend">إضافة صديق</string>
+    <string name="your_invite_code">رمز دعوتك الشخصي</string>
+    <string name="enter_friend_code">أدخل رمز الشخص الآخر (NX-XXXX-XXXX)</string>
+    <string name="send_friend_request">إرسال طلب صداقة</string>
+    <string name="copy_code">نسخ</string>
+    <string name="share_code">مشاركة</string>
+    <string name="regenerate_code">تجديد الرمز</string>
+    <string name="friend_requests">طلبات الصداقة</string>
+    <string name="accept">قبول</string>
+    <string name="decline">رفض</string>
+    <string name="cancel">إلغاء</string>
+    <string name="block">حظر</string>
+    <string name="report">إبلاغ</string>
+
+    <!-- Chat -->
+    <string name="type_message">اكتب رسالة…</string>
+    <string name="online_now">متصل الآن</string>
+    <string name="e2ee_verified">تشفير من طرف إلى طرف (E2EE)</string>
+    <string name="reply">رد</string>
+    <string name="forward">إعادة توجيه</string>
+    <string name="edit">تعديل</string>
+    <string name="delete_for_me">حذف لي</string>
+    <string name="delete_for_everyone">حذف للجميع</string>
+    <string name="pin_message">تثبيت</string>
+    <string name="translate_message">ترجمة</string>
+
+    <!-- Calls -->
+    <string name="call_in_progress">مكالمة جارية…</string>
+    <string name="call_ringing">جاري الرنين…</string>
+    <string name="call_connecting">جاري الاتصال عبر STUN/ICE…</string>
+    <string name="mute_mic">كتم</string>
+    <string name="speaker">مكبر الصوت</string>
+    <string name="toggle_video">فيديو</string>
+    <string name="end_call">إنهاء</string>
+
+    <!-- Media & Transfers -->
+    <string name="send_file">إرسال ملف</string>
+    <string name="photos">صور</string>
+    <string name="videos">فيديو</string>
+    <string name="files">ملفات</string>
+    <string name="transfer_in_progress">جاري إرسال الملف…</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="resume">استئناف</string>
+
+    <!-- Nearby Air -->
+    <string name="nexora_air">NEXORA AIR</string>
+    <string name="nearby_desc">إرسال محلي دون إنترنت عبر Bluetooth أو Wi-Fi Direct للأجهزة القريبة</string>
+    <string name="nearby_honest_note">الوضع المحلي يربط الأجهزة القريبة فعليًا فقط. التواصل البعيد يتطلب اتصال إنترنت.</string>
+
+    <!-- Settings & Profile -->
+    <string name="profile">الملف الشخصي</string>
+    <string name="privacy_security">الخصوصية والأمان</string>
+    <string name="account_management">إدارة الحساب</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="storage_data">التخزين والبيانات</string>
+    <string name="language">اللغة</string>
+    <string name="appearance">المظهر</string>
+    <string name="settings">الإعدادات</string>
+    <string name="about_app">حول التطبيق</string>
+    <string name="net_guard_title">NEXORA Net Guard</string>
+    <string name="shizuku_title">تشخيص Shizuku (اختياري)</string>
+    <string name="permissions_center">الأذونات وصحة النظام</string>
+</resources>
